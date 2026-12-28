@@ -10,6 +10,7 @@
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/attadabhuvanteja-cyber/leetcode/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3842-toggle-light-bulbs](https://github.com/attadabhuvanteja-cyber/leetcode/tree/master/3842-toggle-light-bulbs) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/attadabhuvanteja-cyber/leetcode/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/attadabhuvanteja-cyber/leetcode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -25,6 +26,7 @@
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/attadabhuvanteja-cyber/leetcode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/attadabhuvanteja-cyber/leetcode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Li Chao Tree
 |  |
 | ------- |
