@@ -117,4 +117,12 @@
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/attadabhuvanteja-cyber/leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Binary Search
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/attadabhuvanteja-cyber/leetcode/tree/master/0278-first-bad-version) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/attadabhuvanteja-cyber/leetcode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
