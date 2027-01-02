@@ -41,6 +41,7 @@
 ## String
 |  |
 | ------- |
+| [1796-second-largest-digit-in-a-string](https://github.com/attadabhuvanteja-cyber/leetcode/tree/master/1796-second-largest-digit-in-a-string) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/attadabhuvanteja-cyber/leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/attadabhuvanteja-cyber/leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/attadabhuvanteja-cyber/leetcode/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
@@ -58,6 +59,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [1796-second-largest-digit-in-a-string](https://github.com/attadabhuvanteja-cyber/leetcode/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/attadabhuvanteja-cyber/leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2262-total-appeal-of-a-string](https://github.com/attadabhuvanteja-cyber/leetcode/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/attadabhuvanteja-cyber/leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
